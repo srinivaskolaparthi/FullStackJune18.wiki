@@ -1,3 +1,4 @@
+<pre>
 •	ng generate class my-new-class: add a class to your application
 •	ng generate component my-new-component: add a component to your application
 •	ng generate directive my-new-directive: add a directive to your application
@@ -13,3 +14,5 @@ The generate command and the different sub-commands also have shortcut notations
 •	ng g m my-new-module: add a module to your application
 •	ng g p my-new-pipe: add a pipe to your application
 •	ng g s my-new-service: add a service to your application
+
+</pre>
